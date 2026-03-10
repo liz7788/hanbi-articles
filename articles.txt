@@ -1,0 +1,22 @@
+# 涵彬生技 方格子文章 URL 清單
+# 格式：標題 | URL
+# 新增文章直接在下面加一行，然後跑 python generate_site.py 就會自動更新
+
+# === Cluster E：PIF 產品資訊檔案（15 篇）===
+# 發布後把 URL 貼在標題後面，把前面的 # 刪掉
+
+# PIF是什麼？2026化妝品產品資訊檔案懶人包｜一篇搞懂16項內容 | https://vocus.cc/article/（貼你的URL）
+# PIF怎麼做？16項資料全拆解｜品牌商準備指南 | https://vocus.cc/article/（貼你的URL）
+# PIF費用多少？簽署行情一次看｜2026品牌必看 | https://vocus.cc/article/（貼你的URL）
+# PIF安定性試驗怎麼做？加速試驗與長期試驗全拆解 | https://vocus.cc/article/（貼你的URL）
+# 2026 PIF大限倒數！你的產品準備好了嗎？ | https://vocus.cc/article/（貼你的URL）
+# PIF SA怎麼找？怎麼判斷夠不夠專業 | https://vocus.cc/article/（貼你的URL）
+# PIF自己準備vs找人做？成本時間一次比給你看 | https://vocus.cc/article/（貼你的URL）
+# PIF被退件的常見原因｜SA實務經驗整理 | https://vocus.cc/article/（貼你的URL）
+# 沒有PIF會怎樣？罰則與風險一次看清楚 | https://vocus.cc/article/（貼你的URL）
+# PIF毒理資料怎麼查？SA常用的6個免費資料庫 | https://vocus.cc/article/（貼你的URL）
+# PIF MoS怎麼算？安全邊際公式全拆解 | https://vocus.cc/article/（貼你的URL）
+# PIF不純物評估｜重金屬、微生物、IFRA限量 | https://vocus.cc/article/（貼你的URL）
+# PIF防腐效能試驗PET｜流程、判定標準、費用 | https://vocus.cc/article/（貼你的URL）
+# 小品牌PIF怎麼省錢？最低成本合規指南 | https://vocus.cc/article/（貼你的URL）
+# 進口化妝品PIF怎麼處理？跟國產的差在哪 | https://vocus.cc/article/（貼你的URL）
